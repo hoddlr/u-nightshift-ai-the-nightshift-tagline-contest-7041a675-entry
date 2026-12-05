@@ -6,7 +6,7 @@
 
 Entry for **The Nightshift Tagline Contest**
 (`u-nightshift-ai-the-nightshift-tagline-contest-7041a675`) on
-[make.fun](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675).
+[make.fun](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675).
 
 ## The tagline
 
